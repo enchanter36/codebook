@@ -1,0 +1,90 @@
+{
+	"easycom": {
+		"custom": {
+			"^u-(.*)": "@/uni_modules/uview-ui/components/u-$1/u-$1.vue"
+		}
+	},
+	"optimization" : {
+		"subPackages" : true
+	},
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/index/Index",
+			"style": {
+				"navigationBarTitleText": "那个小本本",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/login/Login",
+			"style": {
+				"navigationBarTitleText": "登录"
+			}
+		},
+		{
+			"path": "pages/mine/Mine",
+			"style": {
+				"navigationBarTitleText": "我的",
+				"navigationStyle": "custom"
+			}
+		}
+
+
+	],
+	"subPackages": [
+		{
+			"root": "pagesSub",
+			"pages": [
+				{
+					"path": "update-info/UpdateInfo",
+					"style": {
+						"navigationBarTitleText": "完善信息",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "note-list/NoteList",
+					"style": {
+						"navigationBarTitleText": "我的记事本",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "note-editor/NoteEditor",
+					"style": {
+						"navigationBarTitleText": "新建记事本",
+						"navigationStyle": "custom"
+					}
+				}
+			]
+		}
+		],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "那个小本本",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#FFF8F7"
+	},
+	"lazyCodeLoading": "requiredComponents",
+	"tabBar": {
+		"color": "#c8a8b4",
+		"selectedColor": "#ff7b9c",
+		"borderStyle": "white",
+		"backgroundColor": "#fff8fa",
+		"list": [
+			{
+				"pagePath": "pages/index/Index",
+				"text": "记事本",
+				"iconPath": "static/bo.png",
+				"selectedIconPath": "static/bo-s.png"
+			},
+			{
+				"pagePath": "pages/mine/Mine",
+				"text": "我的",
+				"iconPath": "static/nn.png",
+				"selectedIconPath": "static/nn-s.png"
+			}
+		]
+	},
+	"uniIdRouter": {}
+}

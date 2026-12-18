@@ -1,0 +1,31 @@
+{
+  "appid": "wx8cd77ba9d14d911e",
+  "compileType": "miniprogram",
+  "libVersion": "3.3.1",
+  "packOptions": {
+    "ignore": [
+      { "type": "folder", "value": "static/font" }
+    ],
+    "include": []
+  },
+  "setting": {
+    "coverView": true,
+    "es6": true,
+    "postcss": true,
+    "minified": true,
+    "enhance": true,
+    "showShadowRootInWxmlPanel": true,
+    "packNpmRelationList": [],
+    "babelSetting": {
+      "ignore": [],
+      "disablePlugins": [],
+      "outputPath": ""
+    }
+  },
+  "cloudfunctionRoot": "cloudfunctions",
+  "condition": {},
+  "editorSetting": {
+    "tabIndent": "insertSpaces",
+    "tabSize": 2
+  }
+}
